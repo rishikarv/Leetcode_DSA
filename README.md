@@ -37,6 +37,7 @@
 | [1848-minimum-distance-to-the-target-element](https://github.com/rishikarv/Leetcode_DSA/tree/master/1848-minimum-distance-to-the-target-element) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/rishikarv/Leetcode_DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/rishikarv/Leetcode_DSA/tree/master/2161-partition-array-according-to-given-pivot) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/rishikarv/Leetcode_DSA/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/rishikarv/Leetcode_DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3875-construct-uniform-parity-array-i](https://github.com/rishikarv/Leetcode_DSA/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/rishikarv/Leetcode_DSA/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -139,6 +140,7 @@
 | [0904-fruit-into-baskets](https://github.com/rishikarv/Leetcode_DSA/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/rishikarv/Leetcode_DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/rishikarv/Leetcode_DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/rishikarv/Leetcode_DSA/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -230,6 +232,7 @@
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/rishikarv/Leetcode_DSA/tree/master/0383-ransom-note) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/rishikarv/Leetcode_DSA/tree/master/3005-count-elements-with-maximum-frequency) |
 ## String Matching
 |  |
 | ------- |
