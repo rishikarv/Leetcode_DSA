@@ -53,6 +53,7 @@
 | [0202-happy-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/rishikarv/Leetcode_DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/rishikarv/Leetcode_DSA/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/rishikarv/Leetcode_DSA/tree/master/0415-add-strings) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/rishikarv/Leetcode_DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3870-count-commas-in-range](https://github.com/rishikarv/Leetcode_DSA/tree/master/3870-count-commas-in-range) |
@@ -239,4 +240,8 @@
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/rishikarv/Leetcode_DSA/tree/master/0796-rotate-string) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/rishikarv/Leetcode_DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
