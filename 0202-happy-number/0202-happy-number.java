@@ -1,22 +1,24 @@
 class Solution {
-    public boolean isHappy(int n) {
-        HashSet <Integer> hash = new HashSet<>();
-      while(true){
-
+    static int sqSum(int num){
         int sum=0;
-        while(n>0){
-            int digit = n%10;
-            sum +=digit*digit;
-            n=n/10;
+        while(num>0){
+            int temp = num%10;
+         sum = sum + temp*temp;
+           num=num/10;
         }
-        if(sum==1)return true;
-        else{
-            n=sum;
+        return sum;
+    }
+    public boolean isHappy(int n) {
+     int slow =n;
+     int fast = n;    
+     while(fast!=1){
+        slow=sqSum(slow);
+        fast= sqSum(fast);
+        fast = sqSum(fast);
+        if(fast==slow && slow!=1){
+            return false;
         }
-        if(hash.contains(n))return false;
-        else{
-            hash.add(n);
-        }
-        }
+     }
+     return true;
     }
 }
