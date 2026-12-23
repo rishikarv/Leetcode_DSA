@@ -21,6 +21,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/rishikarv/Leetcode_DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/rishikarv/Leetcode_DSA/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0287-find-the-duplicate-number) |
 | [0414-third-maximum-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/rishikarv/Leetcode_DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/rishikarv/Leetcode_DSA/tree/master/0560-subarray-sum-equals-k) |
@@ -73,6 +74,7 @@
 | [0189-rotate-array](https://github.com/rishikarv/Leetcode_DSA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/rishikarv/Leetcode_DSA/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0287-find-the-duplicate-number) |
 | [0443-string-compression](https://github.com/rishikarv/Leetcode_DSA/tree/master/0443-string-compression) |
 | [0876-middle-of-the-linked-list](https://github.com/rishikarv/Leetcode_DSA/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/rishikarv/Leetcode_DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -91,6 +93,7 @@
 | [0078-subsets](https://github.com/rishikarv/Leetcode_DSA/tree/master/0078-subsets) |
 | [0231-power-of-two](https://github.com/rishikarv/Leetcode_DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0287-find-the-duplicate-number) |
 ## Recursion
 |  |
 | ------- |
@@ -149,6 +152,7 @@
 | [0141-linked-list-cycle](https://github.com/rishikarv/Leetcode_DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rishikarv/Leetcode_DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0202-happy-number) |
+| [0287-find-the-duplicate-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -159,6 +163,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rishikarv/Leetcode_DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/rishikarv/Leetcode_DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0287-find-the-duplicate-number) |
 | [0875-koko-eating-bananas](https://github.com/rishikarv/Leetcode_DSA/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/rishikarv/Leetcode_DSA/tree/master/1004-max-consecutive-ones-iii) |
 ## Sorting
@@ -244,4 +249,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/rishikarv/Leetcode_DSA/tree/master/0319-bulb-switcher) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
