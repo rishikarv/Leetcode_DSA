@@ -9,6 +9,7 @@
 | [0015-3sum](https://github.com/rishikarv/Leetcode_DSA/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/rishikarv/Leetcode_DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rishikarv/Leetcode_DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0053-maximum-subarray](https://github.com/rishikarv/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/rishikarv/Leetcode_DSA/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/rishikarv/Leetcode_DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/rishikarv/Leetcode_DSA/tree/master/0078-subsets) |
@@ -104,6 +105,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/rishikarv/Leetcode_DSA/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/rishikarv/Leetcode_DSA/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/rishikarv/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/rishikarv/Leetcode_DSA/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/rishikarv/Leetcode_DSA/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/rishikarv/Leetcode_DSA/tree/master/0118-pascals-triangle) |
@@ -253,4 +255,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0287-find-the-duplicate-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/rishikarv/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
