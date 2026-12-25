@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/rishikarv/Leetcode_DSA/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/rishikarv/Leetcode_DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/rishikarv/Leetcode_DSA/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/rishikarv/Leetcode_DSA/tree/master/0016-3sum-closest) |
 | [0033-search-in-rotated-sorted-array](https://github.com/rishikarv/Leetcode_DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rishikarv/Leetcode_DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0053-maximum-subarray](https://github.com/rishikarv/Leetcode_DSA/tree/master/0053-maximum-subarray) |
@@ -72,6 +73,7 @@
 | [0005-longest-palindromic-substring](https://github.com/rishikarv/Leetcode_DSA/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/rishikarv/Leetcode_DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/rishikarv/Leetcode_DSA/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/rishikarv/Leetcode_DSA/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/rishikarv/Leetcode_DSA/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/rishikarv/Leetcode_DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rishikarv/Leetcode_DSA/tree/master/0142-linked-list-cycle-ii) |
@@ -180,6 +182,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/rishikarv/Leetcode_DSA/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/rishikarv/Leetcode_DSA/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/rishikarv/Leetcode_DSA/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/rishikarv/Leetcode_DSA/tree/master/0414-third-maximum-number) |
