@@ -10,7 +10,6 @@
  */
 class Solution {
     public ListNode deleteDuplicates(ListNode head) {
-        ListNode h1 = head;
         ListNode t1 = head;
 
         while(t1!=null && t1.next!=null){
@@ -22,6 +21,6 @@ class Solution {
             }
             
         }
-        return h1;
+        return head;
     }
 }
