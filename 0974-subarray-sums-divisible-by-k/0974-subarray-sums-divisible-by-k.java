@@ -10,10 +10,7 @@ class Solution {
             if (rem < 0) {
                 rem += k;
             }
-           if(hash.containsKey(rem)){
-            count += hash.get(rem);
-           }
-            
+            count=count+hash.getOrDefault(rem,0);
             hash.put(rem,hash.getOrDefault(rem,0)+1);
         }
        
