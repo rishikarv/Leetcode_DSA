@@ -87,6 +87,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/rishikarv/Leetcode_DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1768-merge-strings-alternately](https://github.com/rishikarv/Leetcode_DSA/tree/master/1768-merge-strings-alternately) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/rishikarv/Leetcode_DSA/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2938-separate-black-and-white-balls](https://github.com/rishikarv/Leetcode_DSA/tree/master/2938-separate-black-and-white-balls) |
 ## Simulation
 |  |
 | ------- |
@@ -130,6 +131,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/rishikarv/Leetcode_DSA/tree/master/0011-container-with-most-water) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/rishikarv/Leetcode_DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2938-separate-black-and-white-balls](https://github.com/rishikarv/Leetcode_DSA/tree/master/2938-separate-black-and-white-balls) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -207,6 +209,7 @@
 | [1108-defanging-an-ip-address](https://github.com/rishikarv/Leetcode_DSA/tree/master/1108-defanging-an-ip-address) |
 | [1768-merge-strings-alternately](https://github.com/rishikarv/Leetcode_DSA/tree/master/1768-merge-strings-alternately) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/rishikarv/Leetcode_DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2938-separate-black-and-white-balls](https://github.com/rishikarv/Leetcode_DSA/tree/master/2938-separate-black-and-white-balls) |
 ## Manacher
 |  |
 | ------- |
