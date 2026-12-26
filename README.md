@@ -10,6 +10,7 @@
 | [0016-3sum-closest](https://github.com/rishikarv/Leetcode_DSA/tree/master/0016-3sum-closest) |
 | [0033-search-in-rotated-sorted-array](https://github.com/rishikarv/Leetcode_DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rishikarv/Leetcode_DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/rishikarv/Leetcode_DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/rishikarv/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/rishikarv/Leetcode_DSA/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/rishikarv/Leetcode_DSA/tree/master/0075-sort-colors) |
@@ -74,6 +75,7 @@
 | [0011-container-with-most-water](https://github.com/rishikarv/Leetcode_DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/rishikarv/Leetcode_DSA/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/rishikarv/Leetcode_DSA/tree/master/0016-3sum-closest) |
+| [0042-trapping-rain-water](https://github.com/rishikarv/Leetcode_DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/rishikarv/Leetcode_DSA/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/rishikarv/Leetcode_DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rishikarv/Leetcode_DSA/tree/master/0142-linked-list-cycle-ii) |
@@ -112,6 +114,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/rishikarv/Leetcode_DSA/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/rishikarv/Leetcode_DSA/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/rishikarv/Leetcode_DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/rishikarv/Leetcode_DSA/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/rishikarv/Leetcode_DSA/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/rishikarv/Leetcode_DSA/tree/master/0115-distinct-subsequences) |
@@ -283,4 +286,12 @@
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/rishikarv/Leetcode_DSA/tree/master/0918-maximum-sum-circular-subarray) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/rishikarv/Leetcode_DSA/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/rishikarv/Leetcode_DSA/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
