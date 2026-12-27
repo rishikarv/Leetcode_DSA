@@ -1,0 +1,38 @@
+class Solution {
+    public int[][] insert(int[][] intervals, int[] newInterval) {
+        ArrayList<int[]> list = new ArrayList<>();
+        boolean insert = false;
+        for(int i=0;i<intervals.length;i++){
+            
+            if(insert==false && intervals[i][0]>=newInterval[0]){
+                list.add(newInterval);
+                insert=true;
+            }
+            list.add(intervals[i]);
+        }
+        if(insert==false)list.add(newInterval);
+
+        List<int[]> ans = new ArrayList<>();
+        int start1 = list.get(0)[0];
+        int end1 = list.get(0)[1];
+
+        for(int i=1;i<list.size();i++){
+            int start2 = list.get(i)[0];
+            int end2 = list.get(i)[1];
+
+            if(end1>=start2){
+                start1=start1;
+                end1=Math.max(end1,end2);
+            }
+            else{
+                ans.add(new int[]{start1,end1});
+                start1=start2;
+                end1=end2;
+            }
+            }
+            ans.add(new int[]{start1,end1});
+
+        return ans.toArray(new int[ans.size()][]);
+        
+    }
+}
