@@ -23,6 +23,7 @@ class Solution {
             if(end1>=start2){
                 start1=start1;
                 end1=Math.max(end1,end2);
+                continue;
             }
             else{
                 ans.add(new int[]{start1,end1});
