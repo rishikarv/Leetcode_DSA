@@ -42,6 +42,7 @@
 | [0941-valid-mountain-array](https://github.com/rishikarv/Leetcode_DSA/tree/master/0941-valid-mountain-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/rishikarv/Leetcode_DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/rishikarv/Leetcode_DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [0986-interval-list-intersections](https://github.com/rishikarv/Leetcode_DSA/tree/master/0986-interval-list-intersections) |
 | [1004-max-consecutive-ones-iii](https://github.com/rishikarv/Leetcode_DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/rishikarv/Leetcode_DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/rishikarv/Leetcode_DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -92,6 +93,7 @@
 | [0443-string-compression](https://github.com/rishikarv/Leetcode_DSA/tree/master/0443-string-compression) |
 | [0876-middle-of-the-linked-list](https://github.com/rishikarv/Leetcode_DSA/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/rishikarv/Leetcode_DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [0986-interval-list-intersections](https://github.com/rishikarv/Leetcode_DSA/tree/master/0986-interval-list-intersections) |
 | [1768-merge-strings-alternately](https://github.com/rishikarv/Leetcode_DSA/tree/master/1768-merge-strings-alternately) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/rishikarv/Leetcode_DSA/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2938-separate-black-and-white-balls](https://github.com/rishikarv/Leetcode_DSA/tree/master/2938-separate-black-and-white-balls) |
@@ -314,4 +316,8 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/rishikarv/Leetcode_DSA/tree/master/0303-range-sum-query-immutable) |
+## Sweep Line
+|  |
+| ------- |
+| [0986-interval-list-intersections](https://github.com/rishikarv/Leetcode_DSA/tree/master/0986-interval-list-intersections) |
 <!---LeetCode Topics End-->
