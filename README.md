@@ -219,6 +219,7 @@
 | [0005-longest-palindromic-substring](https://github.com/rishikarv/Leetcode_DSA/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/rishikarv/Leetcode_DSA/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/rishikarv/Leetcode_DSA/tree/master/0008-string-to-integer-atoi) |
+| [0020-valid-parentheses](https://github.com/rishikarv/Leetcode_DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/rishikarv/Leetcode_DSA/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/rishikarv/Leetcode_DSA/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/rishikarv/Leetcode_DSA/tree/master/0115-distinct-subsequences) |
@@ -246,6 +247,7 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/rishikarv/Leetcode_DSA/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/rishikarv/Leetcode_DSA/tree/master/0022-generate-parentheses) |
 ## Sliding Window
 |  |
@@ -320,6 +322,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/rishikarv/Leetcode_DSA/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/rishikarv/Leetcode_DSA/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/rishikarv/Leetcode_DSA/tree/master/0234-palindrome-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/rishikarv/Leetcode_DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
