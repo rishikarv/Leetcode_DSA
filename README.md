@@ -229,6 +229,7 @@
 | [0657-robot-return-to-origin](https://github.com/rishikarv/Leetcode_DSA/tree/master/0657-robot-return-to-origin) |
 | [0796-rotate-string](https://github.com/rishikarv/Leetcode_DSA/tree/master/0796-rotate-string) |
 | [0940-distinct-subsequences-ii](https://github.com/rishikarv/Leetcode_DSA/tree/master/0940-distinct-subsequences-ii) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/rishikarv/Leetcode_DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/rishikarv/Leetcode_DSA/tree/master/1108-defanging-an-ip-address) |
 | [1768-merge-strings-alternately](https://github.com/rishikarv/Leetcode_DSA/tree/master/1768-merge-strings-alternately) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/rishikarv/Leetcode_DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -321,6 +322,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/rishikarv/Leetcode_DSA/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/rishikarv/Leetcode_DSA/tree/master/0234-palindrome-linked-list) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/rishikarv/Leetcode_DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
 |  |
 | ------- |
